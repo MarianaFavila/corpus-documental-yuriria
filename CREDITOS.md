@@ -80,6 +80,8 @@ El Centro de Investigaciones y Estudios Superiores en Antropología Social (CIES
 
 ## Agradecimientos
 
+A Rodrigo Vega Sánchez y a Francisco Cruz Ríos les agradezco de todo corazón el apoyo que me brindaron a lo largo de esta investigación. Valoro especialmente la generosidad con la que compartieron conmigo su tiempo y sus conocimientos, así como el cuidado que pusieron en la lectura de los documentos. Tuve la fortuna de contar con ambos en las distintas etapas de este trabajo. Sin su ayuda, difícilmente habría podido reunir y poner a disposición de otros investigadores el corpus que aquí se presenta.
+
 Agradezco especialmente a la Dra. Patricia Murrieta Flores, del Tecnológico de Monterrey, la generosidad con la que ha compartido sus conocimientos y su experiencia en el campo de las humanidades digitales espaciales. Su asesoría metodológica y las facilidades que me brindó para incorporar a esta investigación herramientas desarrolladas en proyectos anteriores fueron fundamentales para el estudio de las fuentes de Yuririapúndaro.
 
 Agradezco también las facilidades de consulta al personal del Archivo General de la Nación de México, el Archivo General de Indias, el Archivo Histórico Nacional de España, la Biblioteca Nacional de España, la Real Biblioteca del Palacio Real de Madrid y la Newberry Library. La [guía de procedencia](DERECHOS_Y_PROCEDENCIA.md) identifica los fondos y colecciones representados en el corpus.
