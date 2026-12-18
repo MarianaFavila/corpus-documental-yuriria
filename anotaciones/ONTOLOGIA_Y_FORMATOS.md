@@ -81,8 +81,8 @@ El HTML asociado con Covarrubias contiene siete caracteres de salto de página (
 | `archivo_texto_anotado`, `archivo_anotaciones`, `archivo_leyenda` | Rutas relativas de los tres componentes necesarios para leer el par. `archivo_anotaciones` termina en `.ann.json.gz` para Ysassy; se descomprime antes de leer el JSON. |
 | `registros_anotacion`, `formato_exportacion` | Recuento de registros y estructura del par. |
 | `transcripcion_principal`, `relacion_con_transcripcion` | Correspondencia propuesta con el corpus de transcripciones y resultado de la comparación textual disponible. |
-| `autor_anotaciones` | Rodrigo Vega Sánchez, según confirmación del proyecto del 28 de septiembre de 2026. |
-| `estado_revision`, `estado_derechos` | Comprobaciones pendientes para uso, cita y eventual difusión. |
+| `autor_anotaciones` | Rodrigo Vega Sánchez. |
+| `estado_revision`, `estado_derechos` | Comprobaciones para uso, cita y difusión. |
 | `ruta_origen_relativa`, `observaciones` | Ubicación de la exportación en las carpetas de trabajo y notas de selección. |
 
 El corpus permite estudiar expresiones identificadas en los textos y explorar relaciones entre temas y lugares. Para convertirlo en una base comparativa se necesitaría comprobar los límites de los fragmentos, armonizar las tres leyendas con decisiones explícitas, evaluar los textos fuente y documentar el procedimiento de anotación y revisión. El total de 16,034 registros corresponde a la exportación actual y no constituye una medida de cobertura ni de exactitud.
