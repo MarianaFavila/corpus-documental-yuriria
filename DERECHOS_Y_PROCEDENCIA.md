@@ -3,7 +3,7 @@
 Este repositorio reúne copias de trabajo de transcripciones y anotaciones elaboradas a partir de fuentes custodiadas por distintas instituciones. 
 
 | **Conjunto** | **Procedencia** |
-|---|---|---|
+|---|---|
 | AGN | Ramos Tierras, Indios, General de Parte y Mercedes; los números de volumen y expediente constan en `inventario.csv`. 
 | AGI | Tres relaciones agustinas de Yuririapúndaro, Guayangareo y Cuitzeo, incluidas en el conjunto `INDIFERENTE,1529,N.6` según la carpeta del proyecto.|
 | AHN | Carta episcopal en una exportación archivada bajo una carpeta llamada «Visita a Michoacan 1636». | 
