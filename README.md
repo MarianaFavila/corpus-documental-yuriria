@@ -1,5 +1,7 @@
 # Corpus documental de Yuririapúndaro y Michoacán
 
+[![Licencia CC BY-NC 4.0](https://img.shields.io/badge/Licencia-CC%20BY--NC%204.0-17645A)](DERECHOS_Y_PROCEDENCIA.md)
+
 ¿Cómo se repartían las aguas de una acequia? ¿Quiénes podían pescar en una laguna y en qué términos se concedían tierras en sus orillas? Los documentos reunidos aquí permiten seguir estas y otras cuestiones de la historia territorial de Yuririapúndaro y de distintas localidades del obispado de Michoacán durante el periodo novohispano.
 
 El corpus reúne **42 transcripciones principales** y **18 textos con anotaciones**. Quince de los textos anotados corresponden a fuentes representadas en las transcripciones principales. Los otros tres amplían la selección documental.
@@ -52,6 +54,12 @@ Las 16,034 anotaciones se distribuyen entre once expedientes del AGN, tres relac
 Favila Vázquez, Mariana, ed. 2026. *Corpus documental de Yuririapúndaro y Michoacán*. Transcripciones y revisión paleográfica de Mariana Favila Vázquez y Francisco Cruz Ríos, con la colaboración de Rodrigo Vega Sánchez en la transcripción. Anotaciones semánticas de Rodrigo Vega Sánchez. [GitHub](https://github.com/MarianaFavila/corpus-documental-yuriria).
 
 La [ficha bibliográfica](CITATION.cff) identifica el corpus. Cuando cites una fuente histórica, incluye también la institución, el ramo o colección, la signatura y las fojas correspondientes. Para que otras personas puedan recuperar la misma lectura, indica la ruta del archivo consultado y la versión del repositorio.
+
+## Licencia
+
+Las aportaciones originales protegidas de la edición, incluidas las transcripciones y anotaciones en lo que tienen de original, se distribuyen bajo [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es). Puedes compartirlas y adaptarlas con atribución para fines no comerciales. Los elementos de dominio público y los materiales de terceros quedan fuera de esta licencia.
+
+Consulta el [alcance de la licencia](DERECHOS_Y_PROCEDENCIA.md) y el procedimiento para [solicitar autorización para usos comerciales](DERECHOS_Y_PROCEDENCIA.md#usos-comerciales).
 
 ## Integridad de los archivos
 

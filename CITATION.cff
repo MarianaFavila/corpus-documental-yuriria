@@ -6,6 +6,7 @@ message: >-
   Anotaciones semánticas de Rodrigo Vega Sánchez.
 title: Corpus documental de Yuririapúndaro y Michoacán
 type: dataset
+license: CC-BY-NC-4.0
 repository-code: https://github.com/MarianaFavila/corpus-documental-yuriria
 authors:
   - family-names: Favila Vázquez

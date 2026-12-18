@@ -89,3 +89,7 @@ Agradezco también las facilidades de consulta al personal del Archivo General d
 Favila Vázquez, Mariana, ed. 2026. *Corpus documental de Yuririapúndaro y Michoacán*. Transcripciones y revisión paleográfica de Mariana Favila Vázquez y Francisco Cruz Ríos, con la colaboración de Rodrigo Vega Sánchez en la transcripción. Anotaciones semánticas de Rodrigo Vega Sánchez. [GitHub](https://github.com/MarianaFavila/corpus-documental-yuriria).
 
 Al citar un documento individual, incluye la referencia archivística de la fuente original, las fojas correspondientes y la ruta de la versión consultada.
+
+## Licencia de la edición
+
+Las contribuciones originales protegidas de esta edición se ofrecen bajo [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es), con el [alcance y las excepciones descritos en la guía de derechos](DERECHOS_Y_PROCEDENCIA.md). La atribución debe reflejar las contribuciones correspondientes al material que se reutiliza.

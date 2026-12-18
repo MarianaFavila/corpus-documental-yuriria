@@ -82,3 +82,7 @@ El JSON recuperado tiene **1,337,918 bytes** y SHA-256 **`9ccc3a081c1740f6893e5c
 El esquema de AGN incluye 19 clases de anotación con campos más específicos, entre ellos persona, localización, actividad, movilidad y embarcación. La leyenda de AGI enumera 31 códigos de clase: 19 nombres en español y 12 en inglés. La tercera leyenda, `Yuriria_generales`, define 37 códigos de clase, con 19 nombres en español y 18 en inglés. **Los tres esquemas deben leerse por separado**, incluso cuando los códigos se parecen. La descripción completa se encuentra en `ONTOLOGIA_Y_FORMATOS.md`.
 
 Estos archivos pueden servir para búsquedas temáticas, análisis cualitativos y cuantitativos, minería de textos y análisis geográfico del lenguaje, siempre que se tengan presentes las variantes textuales, las diferencias de formato y el estado de revisión de cada fuente.
+
+## Reutilización de las anotaciones
+
+Las aportaciones originales protegidas del equipo se distribuyen bajo [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es). Al compartirlas, reconoce la anotación semántica de Rodrigo Vega Sánchez y la supervisión y verificación de Mariana Favila Vázquez, identifica la fuente, enlaza la licencia e indica las modificaciones. Las herramientas y los esquemas de terceros conservan sus propias condiciones. Consulta el [alcance de la licencia y los usos comerciales](../DERECHOS_Y_PROCEDENCIA.md).
