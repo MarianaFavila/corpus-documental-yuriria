@@ -1,9 +1,12 @@
 cff-version: 1.2.0
 message: >-
-  Cita este conjunto de trabajo y añade la signatura y las fojas de cada fuente
-  histórica consultada.
-title: 'Corpus documental de Yuririapúndaro y Michoacán: transcripciones y anotaciones'
+  Favila Vázquez, Mariana, ed. 2026. Corpus documental de Yuririapúndaro y Michoacán.
+  Transcripciones y revisión paleográfica de Mariana Favila Vázquez y Francisco Cruz Ríos,
+  con la colaboración de Rodrigo Vega Sánchez en la transcripción.
+  Anotaciones semánticas de Rodrigo Vega Sánchez.
+title: Corpus documental de Yuririapúndaro y Michoacán
 type: dataset
+repository-code: https://github.com/MarianaFavila/corpus-documental-yuriria
 authors:
   - family-names: Favila Vázquez
     given-names: Mariana
@@ -11,3 +14,18 @@ authors:
     given-names: Francisco
   - family-names: Vega Sánchez
     given-names: Rodrigo
+preferred-citation:
+  type: edited-work
+  title: Corpus documental de Yuririapúndaro y Michoacán
+  year: 2026
+  url: https://github.com/MarianaFavila/corpus-documental-yuriria
+  editors:
+    - family-names: Favila Vázquez
+      given-names: Mariana
+  authors:
+    - family-names: Favila Vázquez
+      given-names: Mariana
+    - family-names: Cruz Ríos
+      given-names: Francisco
+    - family-names: Vega Sánchez
+      given-names: Rodrigo

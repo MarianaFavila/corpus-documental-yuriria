@@ -6,7 +6,7 @@ El [inventario principal](inventario.csv) describe cada archivo TXT. La unidad d
 
 La selección se basó en los inventarios del proyecto del 27 de septiembre de 2026. De las 45 unidades identificadas con signatura en el AGN, 36 contaban con al menos una transcripción. A esos expedientes se añadió el texto conjunto de Mercedes, volumen 13. Para el AGI, el AHN y la BNE se seleccionaron cinco transcripciones entre 80 archivos con contenido documental.
 
-La selección reúne transcripciones con procedencia archivística documentada. Las fechas, fojas y descripciones de los asuntos proceden del inventario. Mariana Favila Vázquez (MFV) y Francisco Cruz Ríos (FCR) confirmaron su responsabilidad por las 42 transcripciones principales y que las del AGN, AGI, AHN y BNE se trabajaron en Transkribus. Rodrigo Vega Sánchez es el autor de las anotaciones de los 18 pares incorporados. La atribución de autoría y plataforma procede de la confirmación del proyecto del 28 de septiembre de 2026, no se infiere del nombre de los archivos.
+La selección reúne transcripciones con procedencia archivística documentada. Las fechas, fojas y descripciones de los asuntos proceden del inventario. Mariana Favila Vázquez y Francisco Cruz Ríos tuvieron a su cargo la transcripción y revisión paleográfica de los documentos en Transkribus. Rodrigo Vega Sánchez colaboró en algunas transcripciones y realizó las anotaciones con GTA Annotator, desarrollado por el equipo de la Universidad de Lancaster. Mariana Favila Vázquez supervisó y verificó las anotaciones. Los [créditos académicos](CREDITOS.md) detallan las contribuciones y los antecedentes de ambos procedimientos.
 
 ## Criterios de selección de versiones
 
@@ -32,7 +32,7 @@ Las rutas parten de la raíz del repositorio. Las celdas vacías indican que el 
 | `fojas` | Foliación del documento cuando consta en el inventario. |
 | `titulo_asunto` | Título breve o descripción del contenido. |
 | `metodo_version` | Trabajo en Transkribus confirmado por el proyecto y condición de la versión TXT elegida. |
-| `transcriptor` | Responsables de las transcripciones principales: Mariana Favila Vázquez (MFV) y Francisco Cruz Ríos (FCR), según confirmación del proyecto. |
+| `transcriptor` | Responsables principales de la transcripción. Las colaboraciones se describen en los [créditos](CREDITOS.md). |
 | `observaciones` | Dudas de identificación, fechas, versiones y decisiones de tratamiento. |
 
 ## Relación entre transcripciones y anotaciones

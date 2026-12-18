@@ -1,6 +1,6 @@
 # Corpus anotado de Yuririapúndaro y Michoacán
 
-Esta colección reúne **18 textos y sus archivos de anotaciones**, con un total de **16,034 registros**. **Rodrigo Vega Sánchez** es el autor de las anotaciones de los 18 pares.
+Esta colección reúne **18 textos y sus archivos de anotaciones**, con un total de **16,034 registros**. **Rodrigo Vega Sánchez** realizó las anotaciones con *GTA Annotator*, desarrollado por el equipo de la Universidad de Lancaster. **Mariana Favila Vázquez** supervisó y verificó las anotaciones. Los [créditos académicos](../CREDITOS.md) recogen los antecedentes metodológicos de este trabajo y la bibliografía de referencia.
 
 La organización se inspira en la documentación de los [corpus anotados del proyecto *Digging into Early Colonial Mexico* (DECM)](https://github.com/patymurrieta/Digging-into-Early-Colonial-Mexico/tree/master/DECM_Corpus/DECM_Machine_Annotated_Corpus), que conserva juntos los textos, los archivos de anotaciones y sus leyendas. Esta selección corresponde a fuentes y exportaciones del Proyecto YURIRIA. Sus categorías, formatos y estados de revisión se describen aquí a partir de los archivos incorporados.
 

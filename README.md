@@ -4,6 +4,21 @@
 
 El corpus reúne **42 transcripciones principales** y **18 textos con anotaciones**. Quince de los textos anotados corresponden a fuentes representadas en las transcripciones principales. Los otros tres amplían la selección documental.
 
+## Proyecto y edición académica
+
+El corpus es resultado del proyecto *Reconstruyendo el orden territorial novohispano desde las geohumanidades digitales. Análisis geohistórico del paisaje lacustre de Yuririapúndaro (siglos XVI y XVII)*, desarrollado entre 2023 y 2026 con el apoyo del Centro de Investigaciones y Estudios Superiores en Antropología Social (CIESAS). Su preparación acompañó la investigación que dio lugar al libro *Quimera lacustre. Convergencias de agua y tierra en Yuririapúndaro*.
+
+| Responsabilidad | Participantes |
+|---|---|
+| Edición académica, dirección de la investigación y selección documental | Mariana Favila Vázquez |
+| Transcripción y revisión paleográfica | Mariana Favila Vázquez y Francisco Cruz Ríos |
+| Colaboración en la transcripción paleográfica | Rodrigo Vega Sánchez |
+| Anotación semántica | Rodrigo Vega Sánchez |
+| Supervisión y verificación de las anotaciones | Mariana Favila Vázquez |
+| Integración y documentación del corpus | Mariana Favila Vázquez |
+
+Consulta los [créditos académicos y agradecimientos](CREDITOS.md), los [antecedentes metodológicos y tecnológicos](CREDITOS.md#antecedentes-metodológicos-y-tecnológicos) y la [bibliografía comentada](CREDITOS.md#bibliografía-metodológica).
+
 ## Cómo consultar el corpus
 
 1. Busca un lugar, una persona o un asunto en el [inventario de transcripciones](inventario.csv). La columna `archivo_repo` indica la ruta del texto desde la raíz del repositorio.
@@ -32,13 +47,9 @@ La [metodología](METODOLOGIA.md) explica la selección de versiones y los crite
 
 Las 16,034 anotaciones se distribuyen entre once expedientes del AGN, tres relaciones del AGI y cuatro textos asociados con la Biblioteca del Palacio Real, la Biblioteca Nacional de España y la Newberry Library. La [guía de consulta](anotaciones/README.md) explica cómo recuperar los fragmentos. Las [tablas de etiquetas](anotaciones/ONTOLOGIA_Y_FORMATOS.md) permiten interpretar los códigos de cada colección.
 
-## Responsables del trabajo
-
-Las 42 transcripciones principales del AGN, AGI, AHN y BNE fueron trabajadas en Transkribus por Mariana Favila Vázquez (MFV) y Francisco Cruz Ríos (FCR). 
-
-Rodrigo Vega Sánchez es el autor de las anotaciones de los 18 pares. Su verificación corresponde a Mariana Favila Vázquez.
-
 ## Cómo citar
+
+Favila Vázquez, Mariana, ed. 2026. *Corpus documental de Yuririapúndaro y Michoacán*. Transcripciones y revisión paleográfica de Mariana Favila Vázquez y Francisco Cruz Ríos, con la colaboración de Rodrigo Vega Sánchez en la transcripción. Anotaciones semánticas de Rodrigo Vega Sánchez. [GitHub](https://github.com/MarianaFavila/corpus-documental-yuriria).
 
 La [ficha bibliográfica](CITATION.cff) identifica el corpus. Cuando cites una fuente histórica, incluye también la institución, el ramo o colección, la signatura y las fojas correspondientes. Para que otras personas puedan recuperar la misma lectura, indica la ruta del archivo consultado y la versión del repositorio.
 
