@@ -1,6 +1,6 @@
 # Corpus anotado de Yuririapúndaro y Michoacán
 
-Esta carpeta reúne una selección de archivos de la carpeta `Corpus_anotado` del Proyecto YURIRIA. Comprende **18 pares de texto y anotaciones**: once expedientes del Archivo General de la Nación (AGN), tres relaciones del Archivo General de Indias (AGI) y cuatro documentos de una tercera exportación. Las exportaciones contienen **16,034 registros de anotación** en total: 946 del AGN, 460 del AGI y 14,628 de los cuatro documentos adicionales. Son recuentos de los registros presentes en los archivos, no una evaluación de la exhaustividad o calidad de las anotaciones. **Rodrigo Vega Sánchez** es el autor de las anotaciones de los 18 pares.
+Esta colección reúne **18 textos y sus archivos de anotaciones**, con un total de **16,034 registros**. **Rodrigo Vega Sánchez** es el autor de las anotaciones de los 18 pares.
 
 La organización se inspira en la documentación de los [corpus anotados del proyecto *Digging into Early Colonial Mexico* (DECM)](https://github.com/patymurrieta/Digging-into-Early-Colonial-Mexico/tree/master/DECM_Corpus/DECM_Machine_Annotated_Corpus), que conserva juntos los textos, los archivos de anotaciones y sus leyendas. Esta selección corresponde a fuentes y exportaciones del Proyecto YURIRIA. Sus categorías, formatos y estados de revisión se describen aquí a partir de los archivos incorporados.
 
@@ -15,9 +15,9 @@ La organización se inspira en la documentación de los [corpus anotados del pro
 
 En cada carpeta, el texto y sus anotaciones tienen el mismo nombre base. Por ejemplo, `AGN/AGN_Indios_v006_exp44.txt` se acompaña de `AGN/AGN_Indios_v006_exp44.ann.json`. El par de Ysassy contiene `Yuriria_generales/1649_Demarcación_YSASSY.plain.html` y `Yuriria_generales/1649_Demarcación_YSASSY.ann.json.gz`. La relación de cada par, sus metadatos disponibles y el número de registros aparecen en [`inventario_anotaciones.csv`](inventario_anotaciones.csv). Las leyendas identifican las clases y etiquetas de cada exportación; los detalles de los formatos se explican en [`ONTOLOGIA_Y_FORMATOS.md`](ONTOLOGIA_Y_FORMATOS.md).
 
-Esta selección conserva los textos que acompañan a las anotaciones porque sus archivos JSON remiten a esos textos. De los 14 pares del AGN y AGI, trece textos acompañantes difieren a nivel de bytes de la transcripción principal de su fuente en `transcripciones/`; uno coincide exactamente. Entre los cuatro pares de `Yuriria_generales/`, el atribuido a García de Ávalos corresponde a la obra conservada como BNE, ms. 3047, ya presente entre las 42 transcripciones principales. Su HTML anotado se relaciona con otra versión legible del texto localizada en la raíz de `Manuscritos`. Los otros tres, atribuidos a Covarrubias, Ortega Valdivia y Ysassy, amplían la selección de fuentes y tienen su texto acompañante en esta carpeta. En conjunto, **15 pares se vinculan con fuentes de las 42 transcripciones principales y tres pares corresponden a fuentes añadidas**. La identificación de una fuente común por título o signatura no basta para trasladar las posiciones de anotación a otra versión del texto. Las correspondencias entre versiones figuran en el inventario.
+Quince textos se vinculan con documentos del [inventario principal](../inventario.csv). Los otros tres se consultan directamente en esta colección. Para cada par, utiliza el TXT o HTML que se indica en el inventario de anotaciones. Una misma fuente puede presentar diferencias de grafía, abreviación o formato entre versiones.
 
-| Texto de la tercera exportación | Registros | Relación con las 42 transcripciones principales |
+| Texto de `Yuriria_generales/` | Registros | Relación con las 42 transcripciones principales |
 |---|---:|---|
 | Carta de Baltasar de Covarrubias (1619) | 2,749 | Fuente añadida. |
 | Descripción de García de Ávalos (1638) | 578 | Misma obra que BNE, ms. 3047. |
@@ -26,11 +26,29 @@ Esta selección conserva los textos que acompañan a las anotaciones porque sus 
 
 ## Cómo consultar los archivos
 
-1. Busca la fuente en `inventario_anotaciones.csv` y abre la ruta indicada en `archivo_texto_anotado`.
+1. Busca la fuente en el [inventario](inventario_anotaciones.csv). Las rutas parten de la raíz del repositorio. Usa `archivo_leyenda` para interpretar los códigos de la exportación.
 2. Abre el archivo emparejado en `archivo_anotaciones` y consulta `archivo_leyenda` para interpretar los códigos de clase y campo. Conserva juntos los dos archivos de cada par. Para Ysassy, primero lee o descomprime el `.ann.json.gz` según las instrucciones de abajo.
 3. Revisa `formato_exportacion` antes de procesar el contenido JSON. En AGN, el archivo es una **lista** de registros con campos como `text`, `paragraph`, `start`, `end` y `firstEntityCode`; algunos registros también tienen `secondEntityCode`. Tanto en AGI como en la tercera exportación, es un **objeto** con la clave `entities`; cada registro emplea `classId`, `part` y `offsets`. Los identificadores de párrafo aparecen en los archivos `.plain.html`; el TXT del AGN no los marca de la misma manera.
 
-En consecuencia, las posiciones deben interpretarse dentro del formato de exportación correspondiente. Para un análisis automatizado conviene comprobar sobre el texto asociado tanto los fragmentos como su segmentación. El número de registros no equivale necesariamente al número de personas, lugares u otras entidades distintas.
+### Cómo recuperar un fragmento
+
+En los TXT del AGN, `s1p2` identifica la segunda línea. Las posiciones empiezan en cero y el límite final queda fuera del fragmento. Este ejemplo se ejecuta desde la raíz del repositorio y recupera el primer registro de Indios, volumen 6, expediente 44.
+
+```python
+import json
+from pathlib import Path
+
+base = Path("anotaciones/AGN/AGN_Indios_v006_exp44")
+lineas = base.with_suffix(".txt").read_text(encoding="utf-8-sig").split("\n")
+registros = json.loads(base.with_suffix(".ann.json").read_text(encoding="utf-8-sig"))
+registro = registros[0]
+indice = int(registro["paragraph"].split("p")[-1]) - 1
+fragmento = lineas[indice][registro["start"]:registro["end"]]
+assert fragmento == registro["text"]
+print(fragmento, registro["firstEntityCode"])
+```
+
+En los HTML, localiza el párrafo cuyo atributo `id` corresponde a `part`. Para cada elemento de `offsets`, cuenta los caracteres desde `start` en el texto del párrafo, sin incluir las etiquetas HTML. Conserva espacios y saltos de línea. El número de registros cuenta anotaciones y una misma persona o localidad puede aparecer varias veces.
 
 ### Anotaciones comprimidas de Ysassy
 
@@ -52,7 +70,9 @@ Para recuperar el archivo original desde la raíz del repositorio y comprobar su
 
 ```bash
 gunzip -c 'anotaciones/Yuriria_generales/1649_Demarcación_YSASSY.ann.json.gz' > '1649_Demarcación_YSASSY.ann.json'
-sha256sum '1649_Demarcación_YSASSY.ann.json'
+shasum -a 256 '1649_Demarcación_YSASSY.ann.json'  # macOS
+# En Linux también puedes usar
+# sha256sum '1649_Demarcación_YSASSY.ann.json'  # Linux
 ```
 
 El JSON recuperado tiene **1,337,918 bytes** y SHA-256 **`9ccc3a081c1740f6893e5c2a5ce165e265f085a9bc669aab247035ae8c9b770e`**. La copia recuperada se crea en el directorio actual, sin alterar el archivo comprimido del repositorio. `SHA256SUMS.txt` registra la huella del `.gz` que se distribuye, mientras que la huella anterior corresponde al JSON original.

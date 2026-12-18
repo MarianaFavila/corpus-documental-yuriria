@@ -1,6 +1,6 @@
 # Clases, etiquetas y formatos de anotación
 
-Los archivos `annotations-legend.json` identifican los códigos utilizados por cada exportación. Son leyendas de etiquetas de trabajo. Esta carpeta conserva **tres leyendas distintas**: una para los once pares del AGN, otra para los tres del AGI y una tercera para cuatro fuentes asociadas con la Biblioteca del Palacio Real, la BNE y la Newberry Library. Su contenido no debe interpretarse como una ontología formal única ni como prueba de que se aplicaron todas las clases posibles en cada texto.
+Cada archivo `annotations-legend.json` define los códigos de su colección. Para interpretar una etiqueta se necesita la leyenda indicada en el inventario. Por ejemplo, `e_20` designa lugares en el AGI y personas en `Yuriria_generales/`. Las tablas siguientes permiten comparar los tres esquemas.
 
 ## Esquema del AGN
 
@@ -73,7 +73,7 @@ El HTML asociado con Covarrubias contiene siete caracteres de salto de página (
 
 ## Uso de los metadatos y revisión
 
-`inventario_anotaciones.csv` tiene una fila por par y los siguientes campos:
+El [inventario de anotaciones](inventario_anotaciones.csv) contiene una fila por par. Todas las rutas parten de la raíz del repositorio.
 
 | Campo | Contenido |
 |---|---|
@@ -83,6 +83,6 @@ El HTML asociado con Covarrubias contiene siete caracteres de salto de página (
 | `transcripcion_principal`, `relacion_con_transcripcion` | Correspondencia propuesta con el corpus de transcripciones y resultado de la comparación textual disponible. |
 | `autor_anotaciones` | Rodrigo Vega Sánchez. |
 | `estado_revision` | Tipo de revisión registrado para las anotaciones de cada documento. |
-| `ruta_origen_relativa`, `observaciones` | Ubicación de la exportación en las carpetas de trabajo y notas de selección. |
+| `observaciones` | Variantes textuales, alcance de la signatura y particularidades del archivo asociado. |
 
 El corpus permite estudiar expresiones identificadas en los textos y explorar relaciones entre temas y lugares. La comparación entre exportaciones exige interpretar cada etiqueta según su leyenda y cada fragmento según su texto acompañante. El total de 16,034 registros corresponde a la exportación actual y no constituye una medida de cobertura ni de exactitud.

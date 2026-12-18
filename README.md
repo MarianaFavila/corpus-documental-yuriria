@@ -1,10 +1,20 @@
 # Corpus documental de Yuririapúndaro y Michoacán
 
-Repositorio preparado a partir de las carpetas `AGN_Documentos`, `Manuscritos` y `Corpus_anotado` de Proyecto YURIRIA. Reúne transcripciones principales y documentos con anotaciones. Los inventarios permiten localizar su procedencia y distinguir las versiones de un mismo texto. 
+¿Cómo se repartían las aguas de una acequia? ¿Quiénes podían pescar en una laguna y en qué términos se concedían tierras en sus orillas? Los documentos reunidos aquí permiten seguir estas y otras cuestiones de la historia territorial de Yuririapúndaro y de distintas localidades del obispado de Michoacán durante el periodo novohispano.
 
-## Alcance de esta selección
+El corpus reúne **42 transcripciones principales** y **18 textos con anotaciones**. Quince de los textos anotados corresponden a fuentes representadas en las transcripciones principales. Los otros tres amplían la selección documental.
 
-| Procedencia | Unidades de trabajo | TXT seleccionados |
+## Cómo consultar el corpus
+
+1. Busca un lugar, una persona o un asunto en el [inventario de transcripciones](inventario.csv). La columna `archivo_repo` indica la ruta del texto desde la raíz del repositorio.
+2. Si consultas el volumen 13 de Mercedes, localiza primero la pieza en el [índice de las 19 piezas](indice_mercedes_vol13.csv). Las fojas permiten ubicarla dentro de la [transcripción conjunta](transcripciones/AGN/Mercedes/AGN_Mercedes_v0013.txt).
+3. Para saber si hay anotaciones, busca la ruta del TXT en la columna `transcripcion_principal` del [inventario de anotaciones](anotaciones/inventario_anotaciones.csv). Abre el texto indicado en `archivo_texto_anotado` junto con su JSON y su leyenda.
+
+Por ejemplo, para estudiar el mandamiento sobre la apertura de la laguna de Yuriria en General de Parte, volumen 63, expediente 262, puedes comparar la [transcripción principal](transcripciones/AGN/General_de_Parte/AGN_GralPte_v063_exp262_HTR.txt) con el [texto anotado](anotaciones/AGN/AGN_GralPte_v063_exp262.txt). Las abreviaturas desarrolladas en esta segunda versión cambian la posición de las palabras. Por eso los [registros de anotación](anotaciones/AGN/AGN_GralPte_v063_exp262.ann.json) se leen sobre el texto que los acompaña.
+
+## Procedencia de las transcripciones principales
+
+| Procedencia | Documentos | Archivos TXT |
 |---|---:|---:|
 | AGN, Tierras | 12 expedientes | 12 |
 | AGN, Indios | 11 expedientes | 11 |
@@ -16,51 +26,22 @@ Repositorio preparado a partir de las carpetas `AGN_Documentos`, `Manuscritos` y
 | Biblioteca Nacional de España | 1 descripción, ms. 3047 | 1 |
 | **Total** | **36 expedientes del AGN, 19 piezas del volumen 13 y 5 fuentes de otros archivos** | **42 TXT** |
 
-Los 42 TXT son archivos seleccionados para consulta. Un archivo puede contener varias piezas históricas, como sucede con Mercedes, volumen 13. 
+La [metodología](METODOLOGIA.md) explica la selección de versiones y los criterios de descripción. La [guía de procedencia](DERECHOS_Y_PROCEDENCIA.md) identifica los archivos y bibliotecas que custodian las fuentes.
+
+## Corpus anotado
+
+Las 16,034 anotaciones se distribuyen entre once expedientes del AGN, tres relaciones del AGI y cuatro textos asociados con la Biblioteca del Palacio Real, la Biblioteca Nacional de España y la Newberry Library. La [guía de consulta](anotaciones/README.md) explica cómo recuperar los fragmentos. Las [tablas de etiquetas](anotaciones/ONTOLOGIA_Y_FORMATOS.md) permiten interpretar los códigos de cada colección.
 
 ## Responsables del trabajo
 
 Las 42 transcripciones principales del AGN, AGI, AHN y BNE fueron trabajadas en Transkribus por Mariana Favila Vázquez (MFV) y Francisco Cruz Ríos (FCR). 
 
-## Corpus anotado
+Rodrigo Vega Sánchez es el autor de las anotaciones de los 18 pares. Su verificación corresponde a Mariana Favila Vázquez.
 
-La carpeta [`anotaciones/`](anotaciones/README.md) reúne 18 pares de texto y archivo de anotaciones: once expedientes del AGN (946 registros), tres relaciones del AGI (460) y cuatro documentos de la exportación `Yuriria_generales` (14,628). Suman **16,034 registros de anotación**. Cada par conserva el TXT o HTML sobre el que se marcaron los fragmentos, sus anotaciones y la leyenda de la exportación. Los 18 pares y las tres leyendas representan 39 archivos de origen. El archivo de anotaciones de la demarcación de Ysassy se distribuye como `.ann.json.gz`, una compresión sin pérdida del JSON original para facilitar su carga en GitHub; los otros 17 se distribuyen como `.ann.json`. El [inventario de anotaciones](anotaciones/inventario_anotaciones.csv) describe los pares y su relación con las transcripciones principales; las categorías, los formatos y las instrucciones para recuperar el JSON se explican en [anotaciones/README.md](anotaciones/README.md) y [ONTOLOGIA_Y_FORMATOS.md](anotaciones/ONTOLOGIA_Y_FORMATOS.md).
+## Cómo citar
 
-Los once pares del AGN y los tres del AGI corresponden a fuentes presentes entre las 42 transcripciones principales. También corresponden a la fuente BNE ms. 3047 uno de los cuatro pares de `Yuriria_generales`. Los otros tres documentos de esta exportación, una carta vinculada con la Biblioteca del Palacio Real y dos relaciones vinculadas con la Newberry Library, amplían las fuentes representadas en las anotaciones respecto de la selección de transcripciones principales; la referencia a Ayer MS 1106 está identificada a nivel de colección. Los once TXT de `anotaciones/AGN/` son versiones asociadas al trabajo de anotación, no once expedientes adicionales. En el repositorio hay 53 archivos TXT (42 principales y once acompañantes de anotación) y siete HTML acompañantes. Las posiciones de los JSON se refieren exclusivamente al texto de su propio par.
+La [ficha bibliográfica](CITATION.cff) identifica el corpus. Cuando cites una fuente histórica, incluye también la institución, el ramo o colección, la signatura y las fojas correspondientes. Para que otras personas puedan recuperar la misma lectura, indica la ruta del archivo consultado y la versión del repositorio.
 
-## Organización
+## Integridad de los archivos
 
-```text
-inventario.csv
-indice_mercedes_vol13.csv
-SHA256SUMS.txt
-anotaciones/
-  README.md
-  ONTOLOGIA_Y_FORMATOS.md
-  inventario_anotaciones.csv
-  AGN/
-  AGI/
-  Yuriria_generales/
-transcripciones/
-  AGN/
-    Tierras/
-    Indios/
-    General_de_Parte/
-    Mercedes/
-  AGI/
-  AHN/
-  BNE/
-METODOLOGIA.md
-DERECHOS_Y_PROCEDENCIA.md
-CITATION.cff
-```
-
-`inventario.csv` contiene una fila por TXT principal. `indice_mercedes_vol13.csv` registra las 19 piezas localizadas dentro de la transcripción conjunta del volumen. El nombre de cada TXT facilita su localización; para citarlo debe usarse la signatura verificada y, cuando corresponda, la foja.
-
-`SHA256SUMS.txt` registra la huella de cada archivo de este paquete, excepto la suya propia. Los TXT se copiaron sin editar y se verificaron contra los tamaños y huellas de Dropbox al preparar la selección.
-
-De los 39 archivos de origen del corpus anotado, 38 se copiaron sin editar. El JSON de Ysassy se comprimió sin pérdida; al descomprimirlo se recuperan exactamente sus bytes originales, cuya huella SHA-256 es `9ccc3a081c1740f6893e5c2a5ce165e265f085a9bc669aab247035ae8c9b770e`. Se comprobaron técnicamente los **16,034 anclajes** contra el TXT o HTML acompañante.
-
-## Consulta y cita
-
-[METODOLOGIA.md](METODOLOGIA.md) explica la selección documental y el tratamiento de las variantes. La procedencia de los documentos se detalla en [DERECHOS_Y_PROCEDENCIA.md](DERECHOS_Y_PROCEDENCIA.md). Para citar el corpus, consulta [CITATION.cff](CITATION.cff). Al citar una fuente histórica, incluye el archivo, el ramo o colección, la signatura y las fojas correspondientes.
+[SHA256SUMS.txt](SHA256SUMS.txt) contiene las huellas de todos los archivos salvo la del propio listado. En una copia completa del repositorio, ejecuta `shasum -a 256 -c SHA256SUMS.txt` en macOS o `sha256sum -c SHA256SUMS.txt` en Linux desde el directorio principal.
