@@ -33,7 +33,6 @@ Los once pares del AGN y los tres del AGI corresponden a fuentes presentes entre
 ```text
 inventario.csv
 indice_mercedes_vol13.csv
-pendientes_de_revision.csv
 SHA256SUMS.txt
 anotaciones/
   README.md
@@ -53,7 +52,6 @@ transcripciones/
   BNE/
 METODOLOGIA.md
 DERECHOS_Y_PROCEDENCIA.md
-ESTADO_Y_PENDIENTES.md
 CITATION.cff
 ```
 
@@ -62,10 +60,6 @@ CITATION.cff
 `SHA256SUMS.txt` registra la huella de cada archivo de este paquete, excepto la suya propia. Los TXT se copiaron sin editar y se verificaron contra los tamaños y huellas de Dropbox al preparar la selección.
 
 De los 39 archivos de origen del corpus anotado, 38 se copiaron sin editar. El JSON de Ysassy se comprimió sin pérdida; al descomprimirlo se recuperan exactamente sus bytes originales, cuya huella SHA-256 es `9ccc3a081c1740f6893e5c2a5ce165e265f085a9bc669aab247035ae8c9b770e`. Se comprobaron técnicamente los **16,034 anclajes** contra el TXT o HTML acompañante.
-
-## Materiales fuera de la selección principal
-
-Esta primera selección de transcripciones principales deja pendientes las *Relaciones geográficas de Michoacán* en la edición de René Acuña, los fragmentos OCR de la obra de Diego Basalenque alojada por UANL y los TXT situados en la raíz de `Manuscritos` vinculados con la Biblioteca del Palacio Real y la Newberry Library. Los documentos de estas dos últimas instituciones **sí están representados en `anotaciones/Yuriria_generales/`** mediante sus propios HTML y anotaciones; aún no se han incorporado sus TXT de la raíz a `transcripciones/`. También quedan fuera de la selección principal las versiones alternativas de las relaciones del AGI y la versión legible de la descripción de la BNE situada en la raíz, aunque esta última se relaciona con otro par anotado de `Yuriria_generales`. 
 
 ## Consulta, revisión y cita
 
