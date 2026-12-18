@@ -16,7 +16,7 @@ Repositorio preparado a partir de las carpetas `AGN_Documentos`, `Manuscritos` y
 | Biblioteca Nacional de España | 1 descripción, ms. 3047 | 1 |
 | **Total** | **36 expedientes del AGN, 19 piezas del volumen 13 y 5 fuentes de otros archivos** | **42 TXT** |
 
-Los 42 TXT son archivos seleccionados para consulta y revisión. Un archivo puede contener varias piezas históricas, como sucede con Mercedes, volumen 13. 
+Los 42 TXT son archivos seleccionados para consulta. Un archivo puede contener varias piezas históricas, como sucede con Mercedes, volumen 13. 
 
 ## Responsables del trabajo
 
@@ -61,6 +61,6 @@ CITATION.cff
 
 De los 39 archivos de origen del corpus anotado, 38 se copiaron sin editar. El JSON de Ysassy se comprimió sin pérdida; al descomprimirlo se recuperan exactamente sus bytes originales, cuya huella SHA-256 es `9ccc3a081c1740f6893e5c2a5ce165e265f085a9bc669aab247035ae8c9b770e`. Se comprobaron técnicamente los **16,034 anclajes** contra el TXT o HTML acompañante.
 
-## Consulta, revisión y cita
+## Consulta y cita
 
-La selección documental y las decisiones sobre variantes se explican en [METODOLOGIA.md](METODOLOGIA.md). El [estado de las verificaciones](ESTADO_Y_PENDIENTES.md) distingue exclusiones de lagunas reales; las condiciones de difusión se registran en [DERECHOS_Y_PROCEDENCIA.md](DERECHOS_Y_PROCEDENCIA.md). La ficha [CITATION.cff](CITATION.cff) es provisional: las citas de fuentes históricas deben incluir además archivo, ramo o colección, signatura y fojas comprobadas.
+[METODOLOGIA.md](METODOLOGIA.md) explica la selección documental y el tratamiento de las variantes. La procedencia de los documentos se detalla en [DERECHOS_Y_PROCEDENCIA.md](DERECHOS_Y_PROCEDENCIA.md). Para citar el corpus, consulta [CITATION.cff](CITATION.cff). Al citar una fuente histórica, incluye el archivo, el ramo o colección, la signatura y las fojas correspondientes.
