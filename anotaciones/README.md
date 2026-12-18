@@ -57,7 +57,7 @@ sha256sum '1649_Demarcación_YSASSY.ann.json'
 
 El JSON recuperado tiene **1,337,918 bytes** y SHA-256 **`9ccc3a081c1740f6893e5c2a5ce165e265f085a9bc669aab247035ae8c9b770e`**. La copia recuperada se crea en el directorio actual, sin alterar el archivo comprimido del repositorio. `SHA256SUMS.txt` registra la huella del `.gz` que se distribuye, mientras que la huella anterior corresponde al JSON original.
 
-## Alcance y pendientes
+## Alcance
 
 El esquema de AGN incluye 19 clases de anotación con campos más específicos, entre ellos persona, localización, actividad, movilidad y embarcación. La leyenda de AGI enumera 31 códigos de clase: 19 nombres en español y 12 en inglés. La tercera leyenda, `Yuriria_generales`, define 37 códigos de clase, con 19 nombres en español y 18 en inglés. **Los tres esquemas deben leerse por separado**, incluso cuando los códigos se parecen. La descripción completa se encuentra en `ONTOLOGIA_Y_FORMATOS.md`.
 
