@@ -1,26 +1,14 @@
-# Procedencia y condiciones de uso pendientes
+# Procedencia y condiciones de uso
 
-Este repositorio reúne copias de trabajo de transcripciones y anotaciones elaboradas a partir de fuentes custodiadas por distintas instituciones. Permanece **privado** mientras se documentan la procedencia de cada archivo, la autoría de sus intervenciones editoriales y las condiciones aplicables a su eventual difusión. El carácter privado del repositorio no establece una autorización de publicación posterior.
+Este repositorio reúne copias de trabajo de transcripciones y anotaciones elaboradas a partir de fuentes custodiadas por distintas instituciones. 
 
-| Conjunto | Procedencia identificada | Revisión necesaria antes de abrir el acceso |
+| **Conjunto** | **Procedencia** |
 |---|---|---|
-| AGN | Ramos Tierras, Indios, General de Parte y Mercedes; los números de volumen y expediente constan en `inventario.csv`. | Corroborar signaturas, procedencia de cada transcripción y condiciones del AGN para poner el texto a disposición pública. |
-| AGI | Tres relaciones agustinas de Yuririapúndaro, Guayangareo y Cuitzeo, incluidas en el conjunto `INDIFERENTE,1529,N.6` según la carpeta del proyecto. | Cotejar fojas y enlace institucional de cada relación; revisar condiciones de difusión. |
-| AHN | Carta episcopal en una exportación archivada bajo una carpeta llamada «Visita a Michoacan 1636». | Confirmar identificación y signatura, y revisar términos de reutilización y atribución. |
-| BNE | `MSS/3047`, tomo 5 de la colección reunida por Juan Díez de la Calle, según la ficha de la BNE guardada junto a las imágenes; se seleccionó una versión trabajada en Transkribus y existe otra versión anotada. | Cotejar rectos y versos del tramo 9–11, términos de reutilización y diferencias entre versiones. |
-| Biblioteca del Palacio Real | Carta atribuida a Baltasar de Covarrubias, representada mediante un HTML y su JSON en `Yuriria_generales`; hay un TXT relacionado en la raíz de `Manuscritos`. | Corroborar identificación y signatura, procedencia y autoría de las versiones, además de sus condiciones de consulta y difusión. |
-| Newberry Library | Dos relaciones atribuidas a Ortega Valdivia y a Ysassy, representadas mediante pares de HTML y JSON en `Yuriria_generales`; colección [Ayer MS 1106](https://collections.newberry.org/archive/-2KXJ8Z7AGOQ6.html). | Cotejar el tramo C3 y las fojas de cada relación, además de la relación con los TXT de la raíz y las condiciones de difusión de estas versiones. |
+| AGN | Ramos Tierras, Indios, General de Parte y Mercedes; los números de volumen y expediente constan en `inventario.csv`. 
+| AGI | Tres relaciones agustinas de Yuririapúndaro, Guayangareo y Cuitzeo, incluidas en el conjunto `INDIFERENTE,1529,N.6` según la carpeta del proyecto.|
+| AHN | Carta episcopal en una exportación archivada bajo una carpeta llamada «Visita a Michoacan 1636». | 
+| BNE | `MSS/3047`, tomo 5 de la colección reunida por Juan Díez de la Calle, según la ficha de la BNE guardada junto a las imágenes; se seleccionó una versión trabajada en Transkribus y existe otra versión anotada. | 
+| Biblioteca del Palacio Real | Carta atribuida a Baltasar de Covarrubias, representada mediante un HTML y su JSON en `Yuriria_generales`; hay un TXT relacionado en la raíz de `Manuscritos`. | 
+| Newberry Library | Dos relaciones atribuidas a Ortega Valdivia y a Ysassy, representadas mediante pares de HTML y JSON en `Yuriria_generales`; colección [Ayer MS 1106](https://collections.newberry.org/archive/-2KXJ8Z7AGOQ6.html). | 
 
-El campo `transcriptor` de `inventario.csv` ya atribuye las 42 transcripciones principales a Mariana Favila Vázquez (MFV) y Francisco Cruz Ríos (FCR), y el trabajo en Transkribus de los conjuntos AGN, AGI, AHN y BNE está confirmado por el proyecto. `fuente_en_linea` sigue vacío donde no se ha verificado un enlace directo a la unidad documental: la signatura y la ruta de procedencia se conservan en el inventario. La confirmación del uso de Transkribus no identifica por sí sola quién capturó cada imagen ni permite contar cuántas imágenes del inventario se cargaron efectivamente a la plataforma.
-
-La carpeta `anotaciones/` incorpora los 18 pares de textos acompañantes y anotaciones de las exportaciones de trabajo del AGN, el AGI y `Yuriria_generales`, así como sus tres leyendas. La autoría de las anotaciones corresponde a Rodrigo Vega Sánchez. Aún debe documentarse quién definió o modificó las categorías y qué alcance tuvo la revisión de cada conjunto, así como corroborar las referencias archivísticas y aclarar las condiciones de difusión de textos y anotaciones. El inventario de anotaciones registra su procedencia relativa y mantiene señalada esa revisión. La documentación del proyecto DECM sirve como antecedente de organización; sus licencias no se aplican por ello a Yuriria.
-
-## Materiales reservados para una evaluación aparte
-
-- La compilación de *Relaciones geográficas de Michoacán* de la carpeta raíz procede de una edición a cargo de René Acuña. Se registrará la obra y se comprobarán los derechos de la edición y de su archivo digital antes de considerar su incorporación.
-- Los 64 TXT atribuidos a la obra de Diego Basalenque son segmentos OCR de una reproducción alojada en la Colección Digital UANL. Se tratarán como una sola obra con fragmentos de una edición digital, previa comprobación de sus términos de uso. La copia repetida del segmento 59 no representa una fuente adicional.
-- La carta asociada con la Biblioteca del Palacio Real y las dos relaciones asociadas con la Newberry Library aparecen como TXT en la raíz de `Manuscritos`. Esos TXT no se incorporaron a `transcripciones/`, aunque las tres fuentes sí están representadas en `anotaciones/Yuriria_generales/` mediante los HTML y JSON correspondientes. Falta confirmar el origen de sus textos, las signaturas y la autoría de las versiones presentes.
-- Las versiones HTR adicionales, los textos modernizados y la versión legible de la BNE siguen localizables en las carpetas originales. La selección actual conserva una sola versión principal por unidad de trabajo.
-- Nueve expedientes del AGN no tenían TXT en el inventario inicial. Sus imágenes, fichas o PDF no forman parte de las transcripciones seleccionadas.
-
-La ausencia de una licencia en este repositorio es deliberada mientras permanezcan sin resolver estos puntos. Si se prepara una versión pública, habrá que acordar por escrito qué materiales concretos pueden difundirse, qué reconocimiento corresponde a archivos, editores y transcriptores, y qué términos se aplicarán a los textos propios. El inventario conservará una referencia a la fuente de cada unidad aunque una transcripción quede excluida.
+La carpeta `anotaciones/` incorpora los 18 pares de textos acompañantes y anotaciones de las exportaciones de trabajo del AGN, el AGI y `Yuriria_generales`, así como sus tres leyendas. La autoría de las anotaciones corresponde a Rodrigo Vega Sánchez y su verificación a Mariana Favila Vázquez. 
